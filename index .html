@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multigame DebMa Bot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎮 Multigame DebMa Bot 🎮</h1>
+    <p>Play multiple fun games in one place!</p>
+  </header>
+
+  <main id="menu">
+    <button onclick="showGame('guess')">🔢 Number Guessing</button>
+    <button onclick="showGame('rps')">✊✋✌ Rock Paper Scissors</button>
+    <button onclick="showGame('snake')">🐍 Snake Game</button>
+    <button onclick="showGame('puzzle')">🧩 Puzzle Game</button>
+  </main>
+
+  <!-- Number Guessing Game -->
+  <section id="guess" class="game hidden">
+    <h2>🔢 Number Guessing</h2>
+    <p>Guess a number between 1 and 100</p>
+    <input type="number" id="guessInput" placeholder="Enter your guess">
+    <button onclick="makeGuess()">Submit</button>
+    <p>Attempts: <span id="attempts">0</span></p>
+    <p id="guessResult" class="result-message"></p>
+    <button id="playAgainGuess" onclick="resetGuessGame()" class="hidden">Play Again</button>
+    <button onclick="showMenu()">⬅ Back to Menu</button>
+  </section>
+
+  <!-- Rock Paper Scissors -->
+  <section id="rps" class="game hidden">
+    <h2>✊✋✌ Rock Paper Scissors</h2>
+    <button onclick="playerMove('rock')">Rock</button>
+    <button onclick="playerMove('paper')">Paper</button>
+    <button onclick="playerMove('scissors')">Scissors</button>
+    <p id="rpsResult">Make your move!</p>
+    <p>Score: You <span id="playerScore">0</span> - <span id="computerScore">0</span> Computer</p>
+    <button onclick="showMenu()">⬅ Back to Menu</button>
+  </section>
+
+  <!-- Snake Game -->
+  <section id="snake" class="game hidden">
+    <h2>🐍 Snake Game</h2>
+    <canvas id="snakeCanvas" width="400" height="400"></canvas>
+    <p>Score: <span id="snakeScore">0</span> | High Score: <span id="snakeHighScore">0</span></p>
+    <button onclick="startSnakeGame()">Restart Snake</button>
+    <button onclick="showMenu()">⬅ Back to Menu</button>
+  </section>
+
+  <!-- Puzzle Game -->
+  <section id="puzzle" class="game hidden">
+    <h2>🧩 Puzzle Game</h2>
+    <div id="puzzleGrid" class="puzzle-grid"></div>
+    <p>Moves: <span id="puzzleMoves">0</span></p>
+    <p id="puzzleMessage"></p>
+    <button onclick="shufflePuzzle()">Shuffle</button>
+    <button onclick="showMenu()">⬅ Back to Menu</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

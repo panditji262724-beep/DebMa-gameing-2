@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #ff4b5c;
+  color: white;
+  padding: 20px;
+  border-bottom: 5px solid #ff9a9e;
+}
+
+button {
+  background: #6a82fb;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #fc5c7d;
+}
+
+.hidden {
+  display: none;
+}
+
+canvas {
+  border: 2px solid #333;
+  background: black;
+}
+
+.puzzle-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  grid-gap: 5px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.puzzle-grid div {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #6a82fb;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.puzzle-grid .empty {
+  background: transparent;
+  border: 2px dashed #ccc;
+}
